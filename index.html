@@ -149,6 +149,20 @@
   .dl .c { padding: 30px 30px 28px; border-radius: 24px; background: var(--card); border: 1px solid var(--line); }
   .dl h3 { font: 800 24px/1.15 Unbounded, sans-serif; }
   .dl p { color: var(--dim); font-size: 15px; margin: 10px 0 20px; }
+  /* other apps by Avenor */
+  .prods { display: grid; gap: 18px; margin-top: 54px; text-align: left; }
+  .pc { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 44px; align-items: center; padding: 34px; border-radius: 28px; background: var(--card); border: 1px solid var(--line); }
+  .pc .pic { display: flex; justify-content: center; padding: 30px 24px; border-radius: 22px; background: radial-gradient(120% 90% at 30% 20%, rgba(46, 204, 113, .16), transparent 60%), rgba(255, 255, 255, .025); }
+  .pc .pic img { width: 100%; max-width: 360px; height: auto; border-radius: 12px; box-shadow: 0 30px 80px rgba(0, 0, 0, .55); }
+  .pc .tag { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(46, 204, 113, .14); color: #5ee08f; font: 700 12.5px/1 Manrope, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .pc h3 { font: 800 30px/1.1 Unbounded, sans-serif; margin: 16px 0 0; }
+  .pc p { color: var(--dim); font-size: 16px; margin: 12px 0 0; }
+  .pc ul { margin: 18px 0 24px; padding: 0; list-style: none; display: grid; gap: 9px; }
+  .pc li { position: relative; padding-left: 22px; font-size: 15px; }
+  .pc li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 8px; height: 8px; border-radius: 50%; background: #2ecc71; }
+  @media (max-width: 860px) { .pc { grid-template-columns: 1fr; gap: 26px; padding: 24px; } .pc h3 { font-size: 26px; } }
+  /* phones: a long download button wraps instead of widening the page */
+  @media (max-width: 600px) { .dl .btn, .pc .btn { white-space: normal; flex-wrap: wrap; justify-content: center; row-gap: 2px; text-align: center; } }
   .final { text-align: center; padding: 140px 0 120px; }
   .final h2 { font-size: clamp(40px, 7vw, 88px); line-height: 1; font-weight: 800; }
   footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--dim); font-size: 13.5px; }
@@ -250,6 +264,7 @@
   <a class="l" href="#features">Возможности</a>
   <a class="l" href="#pricing">Цена</a>
   <a class="l" href="#faq">Вопросы</a>
+  <a class="l" href="#products">Продукты</a>
   <a class="btn btn-white cta" href="#download">Скачать</a>
 </nav>
 
@@ -448,6 +463,31 @@
         <h3>Windows</h3>
         <p>Windows 10 и 11. Сам обновляется. Есть и <a href="https://github.com/damireng/avenor/releases/latest/download/Avenor.exe">версия без установки</a>.</p>
         <a class="btn btn-white" href="https://github.com/damireng/avenor/releases/latest/download/Avenor-Setup.exe">Скачать установщик <small>3 дня бесплатно</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap center">
+    <p class="eyebrow rv">Продукты</p>
+    <h2 class="rv">Ещё от<br><span class="grad">Avenor.</span></h2>
+    <div class="prods">
+      <div class="pc rv spot">
+        <div class="pic"><img src="media/battery.png" width="509" height="567" loading="lazy" alt="Окно Avenor Battery: заряд мыши, наушников и ноутбука в процентах"></div>
+        <div class="b">
+          <span class="tag">Бесплатно</span>
+          <h3>Avenor Battery</h3>
+          <p>Сколько заряда осталось у мыши, наушников и ноутбука — в процентах, в одном окне. Не нужно открывать фирменные программы каждого устройства.</p>
+          <ul>
+            <li>Значок в трее и маленький виджет поверх окон</li>
+            <li>Уведомление, когда заряд опускается ниже выбранного</li>
+            <li>Bluetooth-наушники и другие устройства, заряд которых знает Windows</li>
+            <li>Гарнитура MCHOSE V9 PRO и мышь VGN Dragonfly 3 Pro Max через их приёмники</li>
+          </ul>
+          <a class="btn btn-white" href="https://github.com/avenorapp/avenor-battery/releases/latest/download/AvenorBattery.exe">Скачать бесплатно <small>Windows 10 и 11</small></a>
+          <p class="fine">Без установки: скачайте и запустите. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» → «Выполнить в любом случае».</p>
+        </div>
       </div>
     </div>
   </div>
