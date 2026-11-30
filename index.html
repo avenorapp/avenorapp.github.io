@@ -2,6 +2,17 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<link rel="alternate" hreflang="ru" href="https://avenorapp.github.io/">
+<link rel="alternate" hreflang="en" href="https://avenorapp.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://avenorapp.github.io/en/">
+<!--lang--><script>
+// visitors whose browser isn't in Russian (or a neighbouring language) get the English site; the RU/EN switch is remembered
+(function () {
+  var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
+  if (l === 'en') location.replace('en/' + location.search + location.hash);
+})();
+</script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Avenor — музыка, которая светится</title>
 <meta name="description" content="Avenor превращает экран в сцену для музыки: клип на весь экран, огненный свет по краям в цветах обложки, текст песни по словам. YouTube Music, Spotify, Яндекс Музыка и SoundCloud. Для Windows.">
@@ -252,6 +263,7 @@
     .price { padding: 30px 22px; }
     .price .amt { font-size: 52px; }
   }
+  .lang { text-decoration: none; color: var(--dim, #b9aec6); font-weight: 700; font-size: 13.5px; padding: 9px 10px; border-radius: 999px; } .lang:hover { color: #fff; }
 </style>
 </head>
 <body>
@@ -265,6 +277,7 @@
   <a class="l" href="#pricing">Цена</a>
   <a class="l" href="#faq">Вопросы</a>
   <a class="l" href="products.html">Продукты</a>
+  <a class="lang" href="en/" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
   <a class="btn btn-white cta" href="#download">Скачать</a>
 </nav>
 

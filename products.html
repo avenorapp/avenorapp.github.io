@@ -2,6 +2,17 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<link rel="alternate" hreflang="ru" href="https://avenorapp.github.io/products.html">
+<link rel="alternate" hreflang="en" href="https://avenorapp.github.io/en/products.html">
+<link rel="alternate" hreflang="x-default" href="https://avenorapp.github.io/en/products.html">
+<!--lang--><script>
+// visitors whose browser isn't in Russian (or a neighbouring language) get the English site; the RU/EN switch is remembered
+(function () {
+  var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
+  if (l === 'en') location.replace('en/products.html' + location.search + location.hash);
+})();
+</script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Продукты — Avenor</title>
 <meta name="description" content="Программы от Avenor для Windows: музыкальный плеер Avenor и бесплатный Avenor Battery — заряд мыши, наушников и ноутбука в процентах.">
@@ -260,6 +271,7 @@
   .pc-avenor li::before { background: var(--pink); }
   .pc .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
   .nav a.l.on { color: var(--text); }
+  .lang { text-decoration: none; color: var(--dim, #b9aec6); font-weight: 700; font-size: 13.5px; padding: 9px 10px; border-radius: 999px; } .lang:hover { color: #fff; }
 </style>
 <body>
 <nav class="nav">
@@ -270,6 +282,7 @@
   <a class="l" href="index.html#pricing">Цена</a>
   <a class="l" href="index.html#faq">Вопросы</a>
   <a class="l on" href="products.html" aria-current="page">Продукты</a>
+  <a class="lang" href="en/products.html" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
   <a class="btn btn-white cta" href="index.html#download">Скачать</a>
 </nav>
 

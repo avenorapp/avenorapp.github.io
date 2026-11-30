@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="alternate" hreflang="ru" href="https://avenorapp.github.io/privacy.html">
+<link rel="alternate" hreflang="en" href="https://avenorapp.github.io/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://avenorapp.github.io/en/privacy.html">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Avenor</title>
+<link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+<main>
+<a class="back" href="./">← Avenor</a> <a class="lang" href="../privacy.html" lang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">RU</a>
+<h1>Privacy</h1>
+<p class="upd">Revised November 30, 2026</p>
+
+<p class="note">In short: Avenor runs on your computer. We have no accounts, no analytics and no ads, and we don’t collect your data.</p>
+
+<h2>What is stored on your computer</h2>
+<ul>
+<li>Your My Music library, your settings and the date your trial started.</li>
+<li>Your music service sign-ins, if you sign in inside Avenor: as in a regular browser, sessions (cookies) are kept. Avenor does not store passwords.</li>
+<li>The Spotify connection: an access token for your Spotify account, issued by Spotify.</li>
+</ul>
+<p>All of this stays in the app’s folder in your Windows profile and isn’t sent anywhere. You can delete it when you uninstall the app.</p>
+
+<h2>Sound</h2>
+<p>To move the wave along the screen edge to the beat, Avenor analyzes the sound your computer plays, right on the computer. The microphone is not used, and sound is neither recorded nor transmitted.</p>
+
+<h2>What goes to the internet</h2>
+<ul>
+<li><b>Music services</b> (Spotify, Yandex Music, YouTube Music, SoundCloud) — search and playback requests, as in normal use of these services. Their privacy policies apply.</li>
+<li><b>YouTube</b> — finding and showing the video of the current song.</li>
+<li><b>Catalogs and lyrics</b> (for example Deezer, iTunes, LRCLIB) — the song title and artist, to find the cover, albums and lyrics.</li>
+<li><b>Key check</b> — the key and computer name are sent to Polar (polar.sh) at activation and during periodic license checks.</li>
+<li><b>Buying from Avenor</b> — after you press Buy, Avenor sends a random number to our server (Cloudflare Workers) to learn about the payment and unlock itself. The server compares it with the order in Polar and stores nothing; like any host, Cloudflare sees your IP address.</li>
+<li><b>Listen together</b> — only if you create or join a room: the free PeerJS server (0.peerjs.com) introduces the two copies of Avenor by room code; they then connect directly and exchange only the song title, artist, cover and position.</li>
+<li><b>Updates</b> — the app checks GitHub for a new version.</li>
+</ul>
+
+<h2>Avenor for Android</h2>
+<p>You sign in to Yandex Music, Spotify and SoundCloud on those services’ own pages inside Avenor: you give your password to them, and Avenor neither sees nor stores it. After sign-in, only the service’s session data is kept on the phone (as in a browser); Avenor uses it to show your likes and playlists and play your music. You can sign out at any time: Profile → Sign out.</p>
+<p>Search queries and song titles with artists go to YouTube Music, Yandex Music, SoundCloud and Spotify (search and playback), YouTube (video), LRCLIB (lyrics) and the iTunes catalog (cover). Avenor’s likes, history and settings are stored only on the phone. Notification access (if you turn it on) is needed to show music from other apps; Avenor does not read the contents of notifications.</p>
+
+<h2>Purchase</h2>
+<p>Payments are processed by Polar Software Inc. (polar.sh). Polar receives your email and payment details and handles them under its own privacy policy. We see the buyer’s email and order details in order to issue the key and help with refunds.</p>
+
+<h2>Contact</h2>
+<p>Questions about data: <a href="mailto:avenor808@gmail.com">avenor808@gmail.com</a>.</p>
+</main>
+</body>
+</html>

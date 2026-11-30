@@ -2,13 +2,24 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<link rel="alternate" hreflang="ru" href="https://avenorapp.github.io/terms.html">
+<link rel="alternate" hreflang="en" href="https://avenorapp.github.io/en/terms.html">
+<link rel="alternate" hreflang="x-default" href="https://avenorapp.github.io/en/terms.html">
+<!--lang--><script>
+// visitors whose browser isn't in Russian (or a neighbouring language) get the English site; the RU/EN switch is remembered
+(function () {
+  var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
+  if (l === 'en') location.replace('en/terms.html' + location.search + location.hash);
+})();
+</script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Условия использования — Avenor</title>
 <link rel="stylesheet" href="legal.css">
 </head>
 <body>
 <main>
-<a class="back" href="./">← Avenor</a>
+<a class="back" href="./">← Avenor</a> <a class="lang" href="en/terms.html" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
 <h1>Условия использования</h1>
 <p class="upd">Лицензионное соглашение с конечным пользователем · редакция от 25 ноября 2026</p>
 
