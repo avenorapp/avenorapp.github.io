@@ -10,7 +10,7 @@
 (function () {
   var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
   if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
-  if (l === 'en') location.replace('en/' + location.search + location.hash);
+  if (l === 'en') window.__go = 1, location.replace('en/' + location.search + location.hash);
 })();
 </script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -614,5 +614,6 @@
   // cards: a soft light follows the cursor
   document.querySelectorAll('.spot').forEach(el => el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
 </script>
+<script src="stat.js" defer></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 (function () {
   var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
   if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
-  if (l === 'en') location.replace('en/terms.html' + location.search + location.hash);
+  if (l === 'en') window.__go = 1, location.replace('en/terms.html' + location.search + location.hash);
 })();
 </script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -61,5 +61,6 @@
 <h2>9. Связь</h2>
 <p>Вопросы и проблемы — на почту <a href="mailto:avenor808@gmail.com">avenor808@gmail.com</a>.</p>
 </main>
+<script src="stat.js" defer></script>
 </body>
 </html>

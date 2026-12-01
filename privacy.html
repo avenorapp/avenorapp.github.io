@@ -10,7 +10,7 @@
 (function () {
   var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
   if (!l) { if (/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) return; l = /^(ru|uk|be|kk|ky|uz|tg|hy|az|ka)\b/i.test(navigator.language || 'en') ? 'ru' : 'en'; }
-  if (l === 'en') location.replace('en/privacy.html' + location.search + location.hash);
+  if (l === 'en') window.__go = 1, location.replace('en/privacy.html' + location.search + location.hash);
 })();
 </script><!--/lang-->
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,9 +21,9 @@
 <main>
 <a class="back" href="./">← Avenor</a> <a class="lang" href="en/privacy.html" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
 <h1>Конфиденциальность</h1>
-<p class="upd">Редакция от 30 ноября 2026</p>
+<p class="upd">Редакция от 1 декабря 2026</p>
 
-<p class="note">Коротко: Avenor работает на вашем компьютере. У нас нет аккаунтов, аналитики и рекламы, и мы не собираем ваши данные.</p>
+<p class="note">Коротко: Avenor работает на вашем компьютере. В программе нет аккаунтов, аналитики и рекламы, и она не собирает ваши данные. На сайте мы только считаем посещения, без cookie и имён.</p>
 
 <h2>Что хранится на вашем компьютере</h2>
 <ul>
@@ -47,6 +47,9 @@
 <li><b>Обновления</b> — программа проверяет на GitHub, вышла ли новая версия.</li>
 </ul>
 
+<h2>Посещения сайта</h2>
+<p>Чтобы знать, сколько людей заходит, сайт отправляет на наш сервер (Cloudflare Workers) отметку о просмотре и о нажатии «Скачать» или «Купить»: откуда вы пришли (название сайта или сервиса), страну и язык сайта. Cookie нет, имён нет, IP-адрес мы не сохраняем: из него, браузера и случайного числа получается метка на один день, а число после этого дня удаляется, и метку уже нельзя связать с вами. Если в браузере включён запрет отслеживания (Do Not Track или Global Privacy Control), отметка не отправляется.</p>
+
 <h2>Avenor для Android</h2>
 <p>Вход в Яндекс Музыку, Spotify и SoundCloud происходит на собственных страницах этих сервисов внутри Avenor: пароль вы вводите им, Avenor его не видит и не хранит. После входа на телефоне хранятся только данные сессии сервиса (как в браузере) — с их помощью Avenor показывает ваши лайки и плейлисты и включает вашу музыку. Выйти можно в любой момент: Профиль → «Выйти».</p>
 <p>В интернет уходят поисковые запросы и название песни с исполнителем: в YouTube Music, Яндекс Музыку, SoundCloud и Spotify (поиск и воспроизведение), в YouTube (клип), в LRCLIB (текст песни) и в каталог iTunes (обложка). «Мне нравится» Avenor, история и настройки хранятся только на телефоне. «Доступ к уведомлениям» (если вы его включите) нужен, чтобы показывать музыку из других приложений; содержимое уведомлений Avenor не читает.</p>
@@ -57,5 +60,6 @@
 <h2>Связь</h2>
 <p>Вопросы о данных — на почту <a href="mailto:avenor808@gmail.com">avenor808@gmail.com</a>.</p>
 </main>
+<script src="stat.js" defer></script>
 </body>
 </html>

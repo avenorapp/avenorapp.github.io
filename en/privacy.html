@@ -13,9 +13,9 @@
 <main>
 <a class="back" href="./">← Avenor</a> <a class="lang" href="../privacy.html" lang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">RU</a>
 <h1>Privacy</h1>
-<p class="upd">Revised November 30, 2026</p>
+<p class="upd">Revised December 1, 2026</p>
 
-<p class="note">In short: Avenor runs on your computer. We have no accounts, no analytics and no ads, and we don’t collect your data.</p>
+<p class="note">In short: Avenor runs on your computer. The app has no accounts, no analytics and no ads, and it doesn’t collect your data. On the site we only count visits, without cookies or names.</p>
 
 <h2>What is stored on your computer</h2>
 <ul>
@@ -39,6 +39,9 @@
 <li><b>Updates</b> — the app checks GitHub for a new version.</li>
 </ul>
 
+<h2>Visits to the site</h2>
+<p>To know how many people visit, the site tells our server (Cloudflare Workers) that a page was viewed or that Download or Buy was pressed: where you came from (the name of the site or service), your country and the site language. There are no cookies and no names, and we don’t keep your IP address: together with your browser and a random number it makes a mark for one day; the number is deleted after that day, so the mark can no longer be connected to you. If your browser asks not to be tracked (Do Not Track or Global Privacy Control), nothing is sent.</p>
+
 <h2>Avenor for Android</h2>
 <p>You sign in to Yandex Music, Spotify and SoundCloud on those services’ own pages inside Avenor: you give your password to them, and Avenor neither sees nor stores it. After sign-in, only the service’s session data is kept on the phone (as in a browser); Avenor uses it to show your likes and playlists and play your music. You can sign out at any time: Profile → Sign out.</p>
 <p>Search queries and song titles with artists go to YouTube Music, Yandex Music, SoundCloud and Spotify (search and playback), YouTube (video), LRCLIB (lyrics) and the iTunes catalog (cover). Avenor’s likes, history and settings are stored only on the phone. Notification access (if you turn it on) is needed to show music from other apps; Avenor does not read the contents of notifications.</p>
@@ -49,5 +52,6 @@
 <h2>Contact</h2>
 <p>Questions about data: <a href="mailto:avenor808@gmail.com">avenor808@gmail.com</a>.</p>
 </main>
+<script src="../stat.js" defer></script>
 </body>
 </html>
